@@ -1,0 +1,8 @@
+letter=(" dear khasim,this python course is nice\n,thanks")
+print(letter)
+letter=(" dear khasim,this python course is nice\t,thanks")
+print(letter)
+letter=(" dear khasim,this python course is \"nice\",thanks")
+print(letter)
+letter=(" dear khasim,this python course is nice\\,thanks")
+print(letter)
